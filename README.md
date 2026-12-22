@@ -36,13 +36,13 @@ Pix (Shipay), Braspag, Conexão Itaú e SiTef.
 
 1. **Problema:** vou ver o cliente usar
 2. **Desenho:** fecho o escopo com MoSCoW
-3. **Construção:** sprint e backlog no Jira, com marcos
+3. **Construção:** sprint e backlog no Azure DevOps, com marcos
 4. **Ativação:** liberação controlada por parâmetro
 5. **Medição:** meço o uso
 
 ## Base técnica
 
-`SQL` `PostgreSQL` `APIs REST` `Webhooks` `WhatsApp Business Platform` `IA generativa` `Jira`
+`SQL` `PostgreSQL` `APIs REST` `Webhooks` `WhatsApp Business Platform` `IA generativa` `Azure DevOps` `Jira (apoio)`
 
 ---
 
