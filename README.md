@@ -42,7 +42,7 @@ Pix (Shipay), Braspag, Conexão Itaú e SiTef.
 
 ## Base técnica
 
-`SQL` `PostgreSQL` `APIs REST` `Webhooks` `WhatsApp Business Platform` `IA generativa` `Azure DevOps` `Jira (apoio)`
+`SQL` `PostgreSQL` `APIs REST` `Webhooks` `WhatsApp Business Platform` `IA generativa` `Azure DevOps`
 
 ---
 
